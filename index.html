@@ -1,0 +1,137 @@
+<html>
+    <head>
+        <title>Experiment 15</title>
+    </head>
+    <style>
+        body {
+            text-align: center;
+            align-items: center;
+            font-weight: 600;
+            font-size: 23px;
+            color: rgb(247, 247, 247);
+            background-color: rgb(51, 51, 109);
+            padding-left: 15%;
+        }
+
+        .container {
+            background-color: rgb(233, 245, 248);
+            border-radius: 10px;
+            width: 1500px;
+            height: auto;
+            padding: 65px;
+            padding-top: 12px;
+            line-height: 1.1;
+            margin-top: 10px;
+            text-align: center;
+           
+        }
+        .gallary
+        {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            
+        }
+        img
+        {
+            height: 250px;
+            width: 250;
+            transition: all 0.3s ease;
+            border-radius: 20px;
+        }
+
+        .img:hover {
+
+            transform: scale(1.01);
+            background-color: rgb(121, 188, 226);
+            box-shadow: 15px 9px 9px rgb(61, 58, 58);
+
+        }
+        .img:active{
+            background-color: black;
+            color: rgb(105, 179, 243);
+        }
+        h1 {
+            color: black;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 0px;
+            margin-bottom: 3px;
+        }
+
+        hr {
+            margin-bottom: 15px;
+        }
+
+        .img {
+            margin-top: 15px;
+            background-color: white;
+            width: 290px;
+            border-radius: 20px;
+            padding: 12px;
+            
+            color: rgb(241, 238, 238);
+         
+        }
+
+        a {
+            text-decoration: none;
+            color: rgb(19, 1, 1);
+        }
+        p
+        {
+            color: rgb(36, 33, 33);
+        }
+
+       
+    </style>
+    <body>
+        <div class="container">
+            <h1>Experiment 15</h1>
+            <hr>
+            <h1>Welcome to My Music World</h1>
+            <br>
+            <br>
+            <p><i>Music is the language of emotions. Click on the image beloow to explore the journey of a soulful singer and enjoy different type of music</i></p>
+            <div class="gallary">
+                <div class="img">
+                    <p>&#x1F3A7;Bhajan</p>
+                    <a href="https://en.wikipedia.org/wiki/Jagjit_Singh"><img src="i1.jpg">
+                    </a>
+                    <audio controls>
+                        <source src="bhajan.mp3.mp3" type="audio/mp3">
+                       </audio> <p>Shree krushna govind </p>
+
+                </div>
+                  <div class="img">
+                    <p>&#x1F3A7;Qawali</p>
+                    <a href="https://en.wikipedia.org/wiki/A._R._Rahman"><img src="i2.jpg">
+                    </a>
+                    <audio controls>
+                        <source src="sanson.mp3.mp3" type="audio/mp3">
+                       </audio> <p>Sanson ki Mala </p>
+                </div>
+                  <div class="img">
+                    <p>&#x1F3A7;Classical</p>
+                    <a href="https://en.wikipedia.org/wiki/Arijit_Singh"><img src="i3.jpg">
+                    </a>
+                    <audio controls>
+                        <source src="Sapphire.mp3.mp3" type="audio/mp3">
+                       </audio> <p>Sapphire</p>
+                </div>
+                  <div class="img">
+                    <p>&#x1F3A7;Pop</p>
+                    <a href="https://en.wikipedia.org/wiki/Yo_Yo_Honey_Singh"><img src="i5.jpg">
+                    </a>
+                    <audio controls>
+                        <source src="brown.mp3.mp3" type="audio/mp3">
+                       </audio> <p> Brown Rang</p>
+                </div>
+                
+            </div>
+            
+            <p><i>Where words fail, music speaks</i></p>
+        </div>
+    </body>
+</html>
